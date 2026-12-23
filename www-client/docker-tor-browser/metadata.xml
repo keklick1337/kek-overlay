@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>gentoo@trustcrypt.com</email>
+		<name>Vladislav Tislenko</name>
+	</maintainer>
+	<longdescription lang="en">
+		Starts Tor Browser in a throwaway Docker container with its own network.
+		The profile, cookies and history are removed when the window is closed,
+		only the downloads directory is kept on the host. The image is built
+		locally on the first start from the signed torproject.org release.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">keklick1337/docker-tor-browser</remote-id>
+		<bugs-to>https://github.com/keklick1337/docker-tor-browser/issues</bugs-to>
+	</upstream>
+</pkgmetadata>
